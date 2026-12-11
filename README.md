@@ -1,6 +1,8 @@
-# SelçukÜniPortal — web
+# SelçukÜniPortal uygulaması — tanıtım taslağı
 
-Bu depo yalnızca derlenmiş web dosyalarını tutar ve GitHub Pages ile yayınlanır:
-https://tekinakyazi-dev.github.io/selcuk-portal-web/
+Bu depo, @selcukuniportaal Instagram sayfasının yöneticilerine sunulmak üzere bağımsız olarak hazırlanmış
+bir tanıtım (prototip) uygulamasının derlenmiş web dosyalarını içerir. Sayfa sahipleri ve Selçuk Üniversitesi
+tarafından hazırlanmamış ve onaylanmamıştır; onlarla resmî bir bağlantısı yoktur.
 
-Kaynak kod gizli `selcuk-portal` deposundadır. Elle düzenlemeyin; her derlemede yeniden yazılır.
+"SelçukÜniPortal" adı, logo, fotoğraflar ve gönderi metinleri hak sahiplerine aittir ve yalnızca tanıtım
+amacıyla, ticari olmayan biçimde kullanılmaktadır. Hak sahibinin talebi hâlinde derhal kaldırılır.
